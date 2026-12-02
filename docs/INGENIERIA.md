@@ -51,3 +51,11 @@ En incidencias se prioriza una reproducción con versiones y salida técnica. Lo
 El cliente de Kali v4.21611 y el firmware v4.23346 del equipo inspeccionado usaban versiones distintas de la estructura de capacidades. El diagnóstico permitió separar el problema de protocolo del funcionamiento de la interfaz. La distribución 1.0.3 incluye un cliente de la versión correspondiente, conserva el firmware y documenta tanto la verificación física realizada como las pruebas de software.
 
 [Consultar el informe original](https://github.com/frangonzas/PROXMARK3/blob/main/INFORME_VERIFICACION.md).
+
+## Caso documentado: DarkFran RF Precision
+
+La versión 1.9.1 añade un módulo de telemetría y filtrado de punto fijo a una aplicación binaria específica. El trabajo incluye análisis de ARM Thumb-2, identificación de funciones nativas, control del presupuesto de flash y auditoría de saltos. El paquete contiene 61.268 bytes de aplicación, con 172 bytes libres; el módulo reserva 16 bytes de RAM.
+
+La verificación distingue la compilación, las 103.041 transiciones EMA comprobadas en ordenador, los 60 bloques aceptados por el programador y la lectura CHIRP posterior sin diferencias respecto a 1.9. La resolución visual de 0,5 dB no demuestra exactitud absoluta de RF. Las comprobaciones físicas específicas de 1.9.1 siguen pendientes y 2.0 RC no se presenta como instalada.
+
+[Arquitectura](https://github.com/frangonzas/BAOFENG-UV-5RH-PRO-MAX/blob/main/docs/ARQUITECTURA.md) · [Validación](https://github.com/frangonzas/BAOFENG-UV-5RH-PRO-MAX/blob/main/docs/VALIDACION.md).

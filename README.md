@@ -4,13 +4,20 @@
 
 # Fran Gonzas
 
-Desarrollo software e integro sistemas con un interés especial por la relación entre **aplicaciones, sistemas operativos, protocolos y hardware**. Mi trabajo público reúne herramientas para Linux/Kali, macOS y Windows, aplicaciones para dispositivos embebidos, radiofrecuencia y laboratorios de seguridad defensiva.
+Trabajo en **electrónica, desarrollo de software, integración de sistemas e ingeniería inversa**, con especial interés en la relación entre aplicaciones, sistemas operativos, protocolos y hardware. Mi portfolio reúne firmware embebido, instrumentación y observación RF/SDR, interfaces para Linux/Kali, macOS y Windows, laboratorios de seguridad defensiva y visualización de datos públicos.
 
 Me interesa que una solución pueda comprenderse, reproducirse y mantenerse: identificar el problema, comprobar la compatibilidad de cada componente, construir la integración y documentar qué se ha probado y bajo qué condiciones.
 
 **[Proyectos y documentación](docs/PROYECTOS.md)** · **[Enfoque de ingeniería](docs/INGENIERIA.md)** · **[Galería técnica](docs/GALERIA.md)** · **[Web personal](https://frangonzas.github.io/)**
 
-## Proyectos actuales
+## Proyectos destacados
+
+### [DarkFran RF Firmware · Baofeng UV-5RH Pro Max](https://github.com/frangonzas/BAOFENG-UV-5RH-PRO-MAX)
+
+Investigación de firmware **5RHBK V0.11 BF** sobre la plataforma de referencia BK4819/ARM Cortex-M4. **DarkFran 1.9.1 RF Precision** incorpora telemetría de batería, RSSI estimado, medidor S, retención de pico, indicadores de ruido y glitch, filtro EMA Q4 y pantalla RF TOOLS en español. La aplicación ocupa 61.268 de 61.440 bytes; conserva 172 bytes libres. Instalación, comunicación serie y lectura CHIRP verificadas; validación física específica pendiente. La versión 2.0 RC permanece sin instalación confirmada.
+
+**C · Python · ARM Thumb-2 · Ingeniería inversa · RF · Punto fijo**  
+[Proyecto](https://github.com/frangonzas/BAOFENG-UV-5RH-PRO-MAX) · [Arquitectura](https://github.com/frangonzas/BAOFENG-UV-5RH-PRO-MAX/blob/main/docs/ARQUITECTURA.md) · [Validación](https://github.com/frangonzas/BAOFENG-UV-5RH-PRO-MAX/blob/main/docs/VALIDACION.md)
 
 ### [ProxLab Studio · Proxmark3 para Kali Linux](https://github.com/frangonzas/PROXMARK3)
 
@@ -35,15 +42,22 @@ Localización comunitaria de la interfaz de **ESP32 Marauder v1.20.0** para el p
 
 NanoVNA-H y ESP32 Marauder son adaptaciones no oficiales: se mantienen los créditos y las licencias de sus proyectos originales. En Marauder, la adaptación publicada modifica cadenas del binario; no se presenta como una recompilación propia del firmware original.
 
-## Sistemas, RF y herramientas de análisis
+## Software, sistemas y laboratorios de investigación
 
 | Proyecto | Trabajo documentado | Plataforma y tecnologías |
 |---|---|---|
 | [Onyx RF Lab · Windows](https://github.com/frangonzas/Onyx-RF-Lab-Windows) | Observación RF con HackRF, espectro, cascada temporal y contexto BLE | Windows · C# · .NET 8 · WPF |
 | [Onyx Flipper Lab](https://github.com/frangonzas/Onyx-FlipperZero-Lab) | Aplicación de auditoría defensiva, mediciones y resúmenes de sesión | Flipper Zero · C · SDK/uFBT |
 | [Wardrive Track](https://github.com/frangonzas/Wardrive-Track) | Análisis local de capturas Wi-Fi/BLE y registros GPS; exportación cartográfica | Linux · macOS · Windows · Python |
+| [BTC·ORB](https://github.com/frangonzas/BTC-ORB) | Explorador de datos públicos de Bitcoin, transacciones, UTXO y visualización de muestras de mempool | Web · HTML · CSS · JavaScript |
 | [Swift Crypto Lab](https://github.com/frangonzas/Swift-Crypto-Lab) | Ejemplo educativo de cifrado autenticado y pruebas con CryptoKit | Plataformas Apple · Swift |
 | [OnyxKode Security Lab](https://github.com/frangonzas/OnyxKode-Security-Lab) | Validación de mensajes, autorización y límites de confianza | Swift · Investigación defensiva |
+
+## Tecnologías y áreas de especialización
+
+**C · Python · Swift · C# · JavaScript · ARM Thumb-2 · STM32 · ESP32 · PyQt6 · .NET 8/WPF · CryptoKit · USB/serie · RFID/NFC · SDR/HackRF · Git/GitHub**
+
+Las tecnologías se citan por su utilización en proyectos públicos documentados, no como certificaciones profesionales.
 
 ## Una muestra del trabajo
 
@@ -58,6 +72,18 @@ NanoVNA-H y ESP32 Marauder son adaptaciones no oficiales: se mantienen los créd
 <strong>ProxLab Studio · Interfaz de exploración</strong><br/><br/>
 <a href="https://github.com/frangonzas/PROXMARK3"><img src="https://raw.githubusercontent.com/frangonzas/PROXMARK3/main/docs/capturas/explorador-demostracion.png" alt="Explorador de ProxLab Studio en modo demostración con datos sintéticos" width="100%" /></a><br/>
 <sub>Modo demostración. Los datos de esta imagen son sintéticos.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong>DarkFran · Identidad visual de arranque</strong><br/><br/>
+<a href="https://github.com/frangonzas/BAOFENG-UV-5RH-PRO-MAX"><img src="https://raw.githubusercontent.com/frangonzas/BAOFENG-UV-5RH-PRO-MAX/main/docs/imagenes/darkfran-arranque.png" alt="Recurso gráfico original de arranque DarkFran" width="100%" /></a><br/>
+<sub>Recurso empleado en el firmware; no es una fotografía del equipo.</sub>
+</td>
+<td width="50%" valign="top">
+<strong>ESP32 Marauder · Edición española V4</strong><br/><br/>
+<a href="https://github.com/frangonzas/ESP32Marauder"><img src="https://raw.githubusercontent.com/frangonzas/ESP32Marauder/main/docs/images/arranque_v4.webp" alt="Fotografía de la pantalla de arranque del Marauder ES V4" width="100%" /></a><br/>
+<sub>Fotografía publicada del dispositivo con la adaptación instalada.</sub>
 </td>
 </tr>
 </table>
@@ -93,5 +119,5 @@ Los laboratorios de seguridad y RF se orientan a aprendizaje, investigación def
 
 ---
 
-**Fran Gonzas** · Software, sistemas y hardware  
-Portfolio basado en proyectos públicos · Información revisada el **12 de noviembre de 2026**.
+**Fran Gonzas** · Electrónica, software, sistemas embebidos e ingeniería inversa  
+Portfolio basado en proyectos públicos · Información revisada el **2 de diciembre de 2026**.
